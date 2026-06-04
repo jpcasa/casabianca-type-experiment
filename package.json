@@ -1,0 +1,21 @@
+{
+  "name": "casabianca-type-experiment",
+  "version": "0.1.0",
+  "description": "An experimental interface type specimen for Casabianca UI Mono and Display studies.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jpcasa/casabianca-type-experiment.git"
+  },
+  "keywords": [
+    "type-specimen",
+    "interface-design",
+    "design-system",
+    "typography",
+    "css"
+  ]
+}
